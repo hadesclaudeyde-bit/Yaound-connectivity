@@ -15,4 +15,4 @@
 <p>Des conseils pour réussir à Yaoundé</p>
 
 <h2>Privilège</h2>
-<p>Des réductions juste pour les étudiants</p>
+<p>Des réductions juste pour les étudiants</p
